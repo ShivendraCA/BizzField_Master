@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1315","UI Login Test","Desktop Chrome","2026-02-13","passed","2026-02-13","","Ui\login.spec.js","",""
+"","1138","UI Login Test","Mobile Chrome","2026-02-13","passed","2026-02-13","","Ui\login.spec.js","",""
+"","4","GET users API","Desktop Chrome","2026-02-13","failed","2026-02-13","","Api\users.api.spec.js","",""
+"","1189","Mobile view test","Desktop Chrome","2026-02-13","passed","2026-02-13","","Mobile\mobile.spec.js","",""
+"","3","GET users API","Mobile Chrome","2026-02-13","failed","2026-02-13","","Api\users.api.spec.js","",""
+"","1198","Mobile view test","Mobile Chrome","2026-02-13","passed","2026-02-13","","Mobile\mobile.spec.js","",""
